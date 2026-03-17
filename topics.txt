@@ -1,1 +1,2 @@
 Probírali jsme c++, objektově orientované programování a verzovací systémy. 
+Dále budeme probírat webové stránky a strukturu webu společně s HTML a CSS.
