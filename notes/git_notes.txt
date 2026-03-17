@@ -1,0 +1,5 @@
+git init – vytvoří nový Git repozitář v aktuální složce
+git clone – stáhne existující repozitář z internetu nebo jiného místa do počítače
+git add – přidá změny do "stage", tedy připraví je ke commitu
+git commit – uloží připravené změny do historie repozitáře spolu s popisem změn
+git push – nahraje lokální změny na vzdálený repozitář
